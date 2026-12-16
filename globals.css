@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "@neondatabase/auth-ui/tailwind";
+
+:root { color-scheme: dark; --bg: #06101e; --panel: #0a1b2c; --cyan: #39e5f2; }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: radial-gradient(ellipse at 50% -20%, #123d5b 0%, #071827 42%, #040b14 100%); color: #eaf8ff; font-family: Arial, Helvetica, sans-serif; min-height: 100vh; }
+a { color: inherit; text-decoration: none; }
+.glass { background: linear-gradient(145deg, rgba(14,43,64,.92), rgba(7,21,36,.88)); border: 1px solid rgba(77,221,238,.18); box-shadow: 0 16px 50px rgba(0,0,0,.22), inset 0 1px rgba(255,255,255,.035); backdrop-filter: blur(18px); }
+.neon-text { color: #8af8ff; text-shadow: 0 0 22px rgba(57,229,242,.35); }
+.neon-border { border: 1px solid rgba(57,229,242,.42); box-shadow: 0 0 24px rgba(57,229,242,.08), inset 0 0 20px rgba(57,229,242,.035); }
+.btn-primary { background: linear-gradient(100deg,#11b8ce,#36e3ef); color: #03131d; font-weight: 800; box-shadow: 0 8px 26px rgba(30,207,224,.2); }
+.btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.field { width: 100%; background: rgba(2,12,22,.72); border: 1px solid rgba(112,193,212,.24); color: #effcff; border-radius: 12px; padding: 12px 14px; outline: none; }
+.field:focus { border-color: #3ce2ed; box-shadow: 0 0 0 3px rgba(60,226,237,.1); }
