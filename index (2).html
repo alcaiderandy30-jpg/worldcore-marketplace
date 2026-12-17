@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="WorldCore Marketplace — a concept for a global AI-powered marketplace designed around trusted discovery, safer transactions, and fraud prevention.">
+  <title>WorldCore Marketplace | Trade Beyond Borders. Built on Trust.</title>
+  <style>
+    :root{--bg:#08111f;--panel:#101d30;--panel2:#13243a;--text:#f4f7fb;--muted:#a9b8ca;--line:rgba(255,255,255,.11);--cyan:#55e1e8;--blue:#668bff;--green:#8df0c0;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(56,115,190,.22),transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(8,17,31,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.2px}.logo{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#06111e;font-weight:950;font-size:20px;box-shadow:0 8px 28px #55e1e833}.links{display:flex;gap:23px;color:var(--muted);font-size:14px}.links a:hover{color:var(--cyan)}.menu{display:none;background:none;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;background:linear-gradient(110deg,var(--cyan),#8bbcff);color:#071321;font-weight:800;border:0;cursor:pointer;transition:transform .2s}.btn:hover{transform:translateY(-2px)}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .hero{padding:100px 0 78px;position:relative;overflow:hidden}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-weight:750;font-size:12px;letter-spacing:1.8px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 15px var(--green)}h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-3px;max-width:850px;margin:20px 0}.gradient{background:linear-gradient(100deg,#fff 5%,var(--cyan) 50%,#91aaff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:700px;color:var(--muted);font-size:19px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.hero-note{font-size:12px;color:#8295ad;margin-top:20px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.visual{border:1px solid var(--line);border-radius:26px;padding:22px;background:linear-gradient(145deg,rgba(30,57,85,.8),rgba(13,25,42,.8));box-shadow:0 25px 90px #0005}.visual-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.orbit{height:260px;display:grid;place-items:center;position:relative}.globe{width:175px;height:175px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d9ffff,#54c7db 16%,#2864a0 48%,#14254e 72%);box-shadow:0 0 45px #55e1e855,inset -20px -20px 45px #06142d;position:relative}.globe:before,.globe:after{content:"";position:absolute;inset:20px 42px;border:1px solid #d5ffff88;border-radius:50%;transform:rotate(30deg)}.globe:after{inset:0 55px;transform:none}.orbit-line{position:absolute;width:260px;height:95px;border:1px solid #67dce877;border-radius:50%;transform:rotate(-25deg)}.orbit-line.two{transform:rotate(38deg);width:225px}.float{position:absolute;background:#0a192b;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:12px;color:#dce9f7;box-shadow:0 8px 24px #0005}.f1{top:25px;left:0}.f2{right:-5px;top:65px}.f3{bottom:20px;left:25px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#ffffff08;border:1px solid var(--line);padding:12px;border-radius:13px}.stat strong{display:block;color:var(--cyan);font-size:18px}.stat span{font-size:11px;color:var(--muted)}
+    section{padding:76px 0}.section-head{max-width:720px;margin-bottom:32px}.kicker{color:var(--cyan);text-transform:uppercase;letter-spacing:1.7px;font-size:11px;font-weight:800}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.13;letter-spacing:-1.5px;margin:10px 0}.section-head p{color:var(--muted);margin:0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,var(--panel),#0d1929);border:1px solid var(--line);border-radius:18px;padding:24px}.icon{width:43px;height:43px;border-radius:13px;background:#55e1e817;border:1px solid #55e1e833;display:grid;place-items:center;font-size:20px;margin-bottom:16px}.card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.feature-list{display:grid;gap:14px}.feature{display:flex;gap:13px;padding:15px 0;border-bottom:1px solid var(--line)}.check{color:var(--green);font-size:18px}.feature b{display:block}.feature span{color:var(--muted);font-size:14px}.panel{background:linear-gradient(145deg,#142942,#0d1929);border:1px solid var(--line);border-radius:22px;padding:28px}.panel h3{margin-top:0}.step{display:flex;gap:16px;margin:20px 0}.num{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:#55e1e81c;color:var(--cyan);font-weight:800}.step p{margin:3px 0 0;color:var(--muted);font-size:14px}.step b{color:var(--text)}.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.phase{padding:19px;border:1px solid var(--line);border-radius:15px;background:#ffffff06}.phase small{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:1px}.phase h3{font-size:16px;margin:8px 0}.phase p{color:var(--muted);font-size:13px;margin:0}.callout{border:1px solid #55e1e844;background:linear-gradient(110deg,#55e1e812,#668bff12);padding:32px;border-radius:22px;display:flex;align-items:center;justify-content:space-between;gap:24px}.callout h2{margin:0 0 8px;font-size:30px}.callout p{margin:0;color:var(--muted)}.notice{font-size:12px;color:#8fa1b8;border-left:2px solid #55e1e8;padding-left:13px;margin-top:22px}.faq{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{cursor:pointer;font-weight:750}.faq p{color:var(--muted);font-size:14px}.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contactbox{background:#ffffff06;border:1px solid var(--line);border-radius:18px;padding:23px}.contactbox p{color:var(--muted);font-size:14px}footer{border-top:1px solid var(--line);padding:28px 0;color:#91a2b8;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr}.visual{max-width:560px}.grid3{grid-template-columns:repeat(2,1fr)}.roadmap{grid-template-columns:repeat(2,1fr)}.links{display:none;position:absolute;top:76px;left:0;right:0;padding:20px;background:#0b1728;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.navcta{display:none}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.hero{padding:70px 0 45px}h1{letter-spacing:-1.8px}.lead{font-size:16px}.grid3,.roadmap,.contact{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}.stat{padding:9px}.stat strong{font-size:15px}.stat span{font-size:10px}.callout{align-items:flex-start;flex-direction:column}.orbit{transform:scale(.88);margin:-8px}.visual{padding:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap navin">
+    <a class="brand" href="#home" aria-label="WorldCore Marketplace home"><span class="logo">W</span><span>WORLDCORE <span style="color:var(--cyan)">MARKETPLACE</span></span></a>
+    <nav class="links" id="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#features">Features</a><a href="#trust">Trust & Safety</a><a href="#how">How It Works</a><a href="#roadmap">Roadmap</a>
+    </nav>
+    <a class="btn navcta" href="#contact">Get in Touch</a>
+    <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> A global marketplace concept</div>
+        <h1>Trade beyond borders.<br><span class="gradient">Built on trust.</span></h1>
+        <p class="lead">WorldCore Marketplace is a proposed global, AI-powered marketplace designed to help buyers and sellers discover opportunities, transact with greater confidence, and reduce exposure to online fraud.</p>
+        <div class="actions"><a class="btn" href="#about">Explore WorldCore <span aria-hidden="true">→</span></a><a class="btn secondary" href="#features">Discover the vision</a></div>
+        <p class="hero-note">Project concept • Designed for global commerce • Trust-centered experience</p>
+      </div>
+      <div class="visual" aria-label="Illustration of a connected global marketplace">
+        <div class="visual-top"><span>WORLDCORE NETWORK</span><span>GLOBAL • CONNECTED</span></div>
+        <div class="orbit"><div class="orbit-line"></div><div class="orbit-line two"></div><div class="globe"></div><div class="float f1">✦ AI-assisted discovery</div><div class="float f2">✓ Trust-focused design</div><div class="float f3">↗ Cross-border potential</div></div>
+        <div class="stats"><div class="stat"><strong>Global</strong><span>Marketplace vision</span></div><div class="stat"><strong>AI-powered</strong><span>Smarter discovery</span></div><div class="stat"><strong>Trust-first</strong><span>Safer commerce goals</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">01 / About the project</div><h2>One marketplace. A world of possibilities.</h2><p>WorldCore aims to connect people, products, and services through a single digital marketplace experience, with trust and safety considered from the beginning.</p></div>
+      <div class="grid3">
+        <article class="card"><div class="icon">🌍</div><h3>Global access</h3><p>A platform concept intended to make it easier for buyers and sellers in different locations to find one another and explore cross-border trade.</p></article>
+        <article class="card"><div class="icon">🤖</div><h3>AI-assisted marketplace</h3><p>Use AI-assisted discovery, recommendations, listing support, and risk signals to make marketplace experiences more useful and informed.</p></article>
+        <article class="card"><div class="icon">🛡️</div><h3>Trust by design</h3><p>Build around seller transparency, transaction safeguards, reporting, and fraud-prevention workflows rather than treating safety as an afterthought.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">02 / Proposed platform features</div><h2>Designed for a better way to buy and sell.</h2><p>The following are planned product capabilities and design goals. They should be implemented, tested, and validated before being advertised as live services.</p></div>
+      <div class="grid3">
+        <article class="card"><div class="icon">🔎</div><h3>Smart product discovery</h3><p>Search, categories, filters, and AI-assisted recommendations to help users find relevant products and services.</p></article>
+        <article class="card"><div class="icon">👤</div><h3>User and seller profiles</h3><p>Account profiles, seller information, listing history, and transparent profile details to support informed decisions.</p></article>
+        <article class="card"><div class="icon">🛍️</div><h3>Product listings</h3><p>Structured listings with images, descriptions, pricing, availability, location, and clear seller terms.</p></article>
+        <article class="card"><div class="icon">💬</div><h3>Buyer–seller communication</h3><p>In-platform messaging and transaction-related communication, with reporting and abuse controls.</p></article>
+        <article class="card"><div class="icon">💳</div><h3>Secure payment integration</h3><p>A future integration with reputable payment providers, subject to provider approval, compliance, and secure implementation.</p></article>
+        <article class="card"><div class="icon">⭐</div><h3>Reviews and reputation</h3><p>Post-transaction feedback and moderation designed to make reputation signals more useful and harder to manipulate.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="trust">
+    <div class="wrap split">
+      <div>
+        <div class="section-head"><div class="kicker">03 / Trust and fraud prevention</div><h2>Make trust part of every step.</h2><p>WorldCore's central differentiator is its focus on safer digital commerce. AI can assist with risk detection, but it should support—not replace—human review, clear policies, and secure engineering.</p></div>
+        <div class="feature-list">
+          <div class="feature"><span class="check">✓</span><div><b>Risk signal monitoring</b><span>Flag unusual listing, account, or transaction patterns for review.</span></div></div>
+          <div class="feature"><span class="check">✓</span><div><b>Seller verification options</b><span>Plan appropriate identity or business checks through qualified providers, with privacy safeguards.</span></div></div>
+          <div class="feature"><span class="check">✓</span><div><b>Secure account practices</b><span>Use protected authentication, access controls, and account recovery safeguards.</span></div></div>
+          <div class="feature"><span class="check">✓</span><div><b>Report, review, and respond</b><span>Give users clear ways to report suspicious activity and provide a fair review process.</span></div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Trust journey</h3>
+        <div class="step"><div class="num">1</div><div><b>Discover</b><p>Users explore listings and review seller information before deciding.</p></div></div>
+        <div class="step"><div class="num">2</div><div><b>Assess</b><p>Platform checks and risk signals can help identify activity that needs attention.</p></div></div>
+        <div class="step"><div class="num">3</div><div><b>Transact</b><p>When implemented, payment flows use an approved provider and clear transaction terms.</p></div></div>
+        <div class="step"><div class="num">4</div><div><b>Resolve and learn</b><p>Support, reporting, dispute workflows, and feedback help improve marketplace safety.</p></div></div>
+        <p class="notice">Important: This website is a project presentation, not proof that identity verification, AI fraud detection, escrow, payments, or dispute services are currently active. Do not send money or sensitive personal information through this demo page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">04 / How it could work</div><h2>A simple experience for both sides of the marketplace.</h2><p>The intended user journey keeps product discovery, communication, and transaction information clear.</p></div>
+      <div class="grid3">
+        <article class="card"><div class="icon">🧑‍💻</div><h3>For buyers</h3><p>Create an account, search for products or services, compare listings, review seller details, ask questions, and complete purchases through supported payment flows once available.</p></article>
+        <article class="card"><div class="icon">🏪</div><h3>For sellers</h3><p>Build a seller profile, publish accurate listings, respond to buyers, manage orders, and develop a trustworthy reputation through completed transactions.</p></article>
+        <article class="card"><div class="icon">⚙️</div><h3>For platform operations</h3><p>Moderate listings, review risk alerts, respond to reports, maintain platform security, and monitor service quality.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">05 / Development roadmap</div><h2>From project design to a trusted platform.</h2><p>A practical phased approach can turn the WorldCore vision into a testable product.</p></div>
+      <div class="roadmap">
+        <article class="phase"><small>Phase 01</small><h3>Foundation</h3><p>Validate user needs, define policies, design the experience, and build the initial website and product requirements.</p></article>
+        <article class="phase"><small>Phase 02</small><h3>MVP marketplace</h3><p>Build accounts, seller profiles, listings, search, messaging, and basic administration tools.</p></article>
+        <article class="phase"><small>Phase 03</small><h3>Trust systems</h3><p>Integrate payment-provider options, reporting, moderation, risk signals, and appropriate verification services.</p></article>
+        <article class="phase"><small>Phase 04</small><h3>Test and expand</h3><p>Run a controlled pilot, measure outcomes, improve reliability, and plan expansion based on evidence.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="mission">
+    <div class="wrap">
+      <div class="callout"><div><div class="kicker">Our mission</div><h2>Make global commerce feel more connected—and more trustworthy.</h2><p>WorldCore Marketplace is being developed around opportunity, accessibility, innovation, and safer online transactions.</p></div><a class="btn" href="#contact">Connect with the project →</a></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">06 / Frequently asked questions</div><h2>About WorldCore</h2></div>
+      <details class="faq"><summary>Is WorldCore Marketplace already fully operational?</summary><p>This page presents the project concept and proposed features. It does not claim that a complete marketplace, payment system, or fraud-detection service is live.</p></details>
+      <details class="faq"><summary>What makes WorldCore different?</summary><p>The project is centered on combining global marketplace discovery with AI-assisted experiences and a deliberate focus on transaction safety and fraud prevention.</p></details>
+      <details class="faq"><summary>Will it support international transactions?</summary><p>Global commerce is part of the vision. Actual country coverage, currencies, shipping, taxes, payments, and legal requirements will depend on implementation and partner availability.</p></details>
+      <details class="faq"><summary>How will AI be used?</summary><p>Potential uses include recommendations, listing assistance, customer support, and identifying suspicious patterns for review. AI decisions should be monitored, explainable where appropriate, and subject to safeguards.</p></details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">07 / Contact and collaboration</div><h2>Help shape the future of WorldCore.</h2><p>Interested in the project, collaboration, or supporting its development? Use the project owner's verified contact details below once you have added them.</p></div>
+      <div class="contact">
+        <div class="contactbox"><h3>Project</h3><p><b>WorldCore Marketplace</b><br>Global AI-powered marketplace concept focused on secure transactions and fraud prevention.</p></div>
+        <div class="contactbox"><h3>Project contact</h3><p><b>Email:</b> Add your official project email<br><b>Founder:</b> Add founder or organization details<br><b>Social links:</b> Add verified official pages</p><p class="notice">Replace these placeholders before publishing. Never publish private phone numbers, home addresses, or personal documents.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© <span id="year"></span> WorldCore Marketplace. All rights reserved.</span><span>Built around global opportunity, AI innovation, and trust.</span></div></footer>
+<script>
+  const menu = document.getElementById('menu');
+  const links = document.getElementById('navlinks');
+  menu.addEventListener('click', () => {
+    const isOpen = links.classList.toggle('open');
+    menu.setAttribute('aria-expanded', String(isOpen));
+  });
+  links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    links.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
